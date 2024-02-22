@@ -1,0 +1,33 @@
+Welcome to the Wiki for the Zen Cart `One-Page Checkout` plugin!
+
+This documentation contains implementation details associated with the *guest-checkout* and *registered-account* features introduced by v2.0.0 of the plugin and augments the information already present in the plugin's readme. The roots of OPC's *guest-checkout* and *registered-account* processing (*OPC-GC/RA*) are found in the [COWOA](https://www.zen-cart.com/showthread.php?196995-COWOA-%28for-ZC-v1-5-x%29) (by @DivaVocals, @countrycharm and others) and [COWAA](https://www.zen-cart.com/downloads.php?do=file&id=2131) (by @davewest) plugins &hellip; but the implementation is quite different.
+
+**Notes:** 
+
+1. Supports Zen Cart versions 1.5.7**a**, 1.5.8, 1.5.8a and has been tested with the current `alpha` version of 2.0.0.
+5. Supports PHP versions 7.4 through 8.3.
+
+## Overview ##
+
+*One-Page Checkout* enables a Zen Cart store &mdash; without additional fees &mdash; to present an up-to-date checkout experience to its customers, with the introduction of the following features:
+
+- ***Guest checkout***. Enables a store to provide a fast-path through its checkout process.  An *OPC-GC* customer's information is gathered and saved for *only the current order*.  In this checkout path, the `create_account`, `checkout_shipping`, `checkout_payment` and `checkout_confirmation` steps are combined in a single, AJAX-aided `checkout_one` page.
+
+- ***Registered accounts***.  Enables a store to gather *minimal* information from a customer in its account-creation processing.  An *OPC-RA* customer has all the benefits of a regular store customer, but they have not yet provided any address-related information.  They can sign up for newsletters, product notifications and wishlists &hellip; just like full-account holders.  When an *OPC-RA* customer checks out, the `checkout_one` page's processing requires that they supply that address information.
+
+- ***Temporary addresses***.  A non-guest-customer has the option of using an address *only for the current order*.  
+
+Refer to the links below for additional information.
+
+## Additional Information ###
+
+Refer to the [readme.html](https://htmlpreview.github.io/?https://github.com/lat9/one_page_checkout/blob/master/docs/one_page_checkout/readme.html) in this GitHub repository for additional details.
+
+See also:
+
+[Storefront Considerations](pages/storefront.md)
+
+[HTML/jQuery Selectors](pages/jquery_selectors.md)
+
+[Admin Considerations](pages/admin.md)
+
