@@ -17,7 +17,7 @@ Like its predecessors, OPC-GC/RA provides an [order_status](Order-Status-Page-Mo
 
 ## Additional Topics ##
 
-[Customer-Address Management](address_management.md)
+[Customer-Address Management](Customer-Address-Management)
 
 ## Implementation Notes ##
 
