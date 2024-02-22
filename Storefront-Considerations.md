@@ -10,7 +10,7 @@ Page Name | Modifications
 [checkout_one](Checkout-One-Page) | Updated to gather guest-customer contact information and provide full support for the plugin's temporary billing- and shipping-addresses.
 [checkout_success](Checkout-Success-Page-Modifications) | Recognizes when an order has been placed by a guest.  The guest has the opportunity to "convert" to a fully-registered account by supplying an account password.
 [create_account](Create-Account-Page-Modifications) | Displays a modified form for entry, requiring only the non-address-related elements for the customer.
-[create_account_success](create_account_success_page.md) | Displays a modified version of the page when the just-created account is for a registered-account only.
+[create_account_success](Create-Account-Success-Page-Modifications) | Displays a modified version of the page when the just-created account is for a registered-account only.
 [download](download_page.md) | Provides the order-lookup by order-id and email-address, enabling guest customers to download their purchases.
 [login](login_page.md) | Displays an alternate form of the page when either the OPC's guest-checkout or registered-accounts processing is enabled.
 
