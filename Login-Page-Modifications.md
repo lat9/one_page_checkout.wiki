@@ -30,7 +30,7 @@ Clicking
 - *Sign In* causes the store's `login` page to process the login attempt.
 - *Check Out with PayPal* sends the not-logged-in customer to PayPal for an express-checkout.
 - *Checkout* starts the OPC's guest-checkout process, taking the customer to the `checkout_one` page.
-- *Sign Up* causes the store's [create_account](create_account_page.md) page to be displayed.
+- *Sign Up* causes the store's [create_account](Create-Account-Page-Modifications) page to be displayed.
 
 
 The language-text associated with the changes is found in `includes/languages/english/login_guest.php` and the page-template is found in `includes/templates/template_default/templates/tpl_login_guest.php`.
