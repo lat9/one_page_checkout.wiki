@@ -29,5 +29,5 @@ See also:
 
 [HTML/jQuery Selectors](HTML-Selectors-used-by-OPC's-jQuery)
 
-[Admin Considerations](pages/admin.md)
+[Admin Considerations](Admin-Considerations)
 
