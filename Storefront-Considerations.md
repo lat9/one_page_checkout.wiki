@@ -13,7 +13,7 @@ Page Name | Modifications
 [create_account_success](Create-Account-Success-Page-Modifications) | Displays a modified version of the page when the just-created account is for a registered-account only.
 [login](login_page.md) | Displays an alternate form of the page when either the OPC's guest-checkout or registered-accounts processing is enabled.
 
-Like its predecessors, OPC-GC/RA provides an [order_status](order_status_page.md) page that enables a not-logged-in customer to check the status of their order.
+Like its predecessors, OPC-GC/RA provides an [order_status](Order-Status-Page-Modifications) page that enables a not-logged-in customer to check the status of their order.
 
 ## Additional Topics ##
 
