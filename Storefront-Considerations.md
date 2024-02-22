@@ -8,7 +8,7 @@ Page Name | Modifications
 -------------  | -------------
 [address_book](Address‐Book-Page-Modifications) | Recognizes when a customer-account does not yet have a defined primary address (i.e. the customer has registered for an account).
 [checkout_one](Checkout-One-Page) | Updated to gather guest-customer contact information and provide full support for the plugin's temporary billing- and shipping-addresses.
-[checkout_success](checkout_success_page.md) | Recognizes when an order has been placed by a guest.  The guest has the opportunity to "convert" to a fully-registered account by supplying an account password.
+[checkout_success](Checkout-Success-Page-Modifications) | Recognizes when an order has been placed by a guest.  The guest has the opportunity to "convert" to a fully-registered account by supplying an account password.
 [create_account](create_account_page.md) | Displays a modified form for entry, requiring only the non-address-related elements for the customer.
 [create_account_success](create_account_success_page.md) | Displays a modified version of the page when the just-created account is for a registered-account only.
 [download](download_page.md) | Provides the order-lookup by order-id and email-address, enabling guest customers to download their purchases.
