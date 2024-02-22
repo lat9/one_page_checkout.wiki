@@ -25,7 +25,7 @@ Refer to the [readme.html](https://htmlpreview.github.io/?https://github.com/lat
 
 See also:
 
-[Storefront Considerations](pages/storefront.md)
+[Storefront Considerations](Storefront-Considerations)
 
 [HTML/jQuery Selectors](pages/jquery_selectors.md)
 
