@@ -1,7 +1,5 @@
 *One-Page Checkout* issues various notifications to enable site-specific (or other plugins) to seamlessly integrate with *OPC* without modifications.
 
-## Issued by `$_SESSION['opc']`
-
 These notifications are issued in `function` scope via `$this`, so watching observers have access to the class' _public_ variables as well as those provided in the notification.  This class is an instantiation of `/includes/classes/OnePageCheckout.php`.
 
 | Notifier | Description |
@@ -23,9 +21,6 @@ These notifications are issued in `function` scope via `$this`, so watching obse
 The sections below document the variables supplied by each notification.
 
 -----
-
-### Issued by `$_SESSION['opc']`
-
 
 #### Guest Checkout Override
 
