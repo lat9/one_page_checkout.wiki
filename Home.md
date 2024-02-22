@@ -27,7 +27,7 @@ See also:
 
 [Storefront Considerations](Storefront-Considerations)
 
-[HTML/jQuery Selectors](pages/jquery_selectors.md)
+[HTML/jQuery Selectors](HTML-Selectors-used-by-OPC's-jQuery)
 
 [Admin Considerations](pages/admin.md)
 
