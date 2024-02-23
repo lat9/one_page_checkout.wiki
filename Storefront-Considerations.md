@@ -1,3 +1,11 @@
+When you've enabled _One-Page Checkout_, the customer will see a single-page _similar to_ the images shown [here](Checkout-One-Page); the actual layout will depend on the template that is currently active for your store and the _OPC_ options that you have enabled.  The customer uses the form to apply any coupon (or gift-certificate) codes, choose their shipping and payment methods and then clicks that "Confirm Order" button &hellip; which takes them to a transitional confirmation page and subsequently to the `checkout_success` page.  If they've chosen a payment method that accepts credit-cards onsite, then an additional confirmation page is displayed from which the customer re-confirms their order.
+
+**Notes:**
+
+1. Customers that access your site using a version of **Internet Explorer less than 9.0** will continue to see the "traditional" multi-page version of the checkout process.
+2. This page uses jQuery to handle the submittal of the checkout-related form.  If the customer has disabled javascript in their browser or if there's a jQuery-related error on the page, _the customer is unable to checkout via **OPC**_.  In this case, the plugin displays a message to the customer with a link to the multi-page checkout handling so that they can still checkout.
+3. This page's display **depends heavily** on the [mode](Customer-Address-Management) that a customer uses to perform their checkout.
+
 *OPC-GC/RA* ***does not*** create `customers` database records for its processing; address- and contact-information for a guest-placed order is recorded *only in that order*.  Instead, its admin-initialization script creates "dummy" records that identify a guest-customer (in the `customers` and `customers_info` tables) as well as "dummy" records that identify a temporary billing- and shipping-address (in the `address_book` table).
 
 **Note:** Order-confirmation emails sent to guest-customers *whose email address is not registered with your store* will be sent in `TEXT` format.
