@@ -12,5 +12,6 @@ Here's a bit more organized index of the various articles in this Wiki:
 
 - [HTML/jQuery Selectors](HTML-Selectors-used-by-OPC's-jQuery)
 - [Notifications Issued](Notifications-Issued)
+- [Troubleshooting](Troubleshooting)
 
 
