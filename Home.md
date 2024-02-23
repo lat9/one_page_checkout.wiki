@@ -4,14 +4,25 @@ Refer to the [readme.html](https://htmlpreview.github.io/?https://github.com/lat
 
 Here's a bit more organized index of the various articles in this Wiki:
 
-[Storefront Considerations](Storefront-Considerations)
+## Storefront Changes
+  - [Overview](Storefront-Considerations)
+  - [Addresses for Different Account Types](Customer-Address-Management)
+  - **Page-specific Additions and Modifications**
+    - [`address_book`](Address‐Book-Page-Modifications)
+    - [`checkout_one`](Checkout-One-Page)
+    - [`checkout_success`](Checkout-Success-Page-Modifications)
+    - [`create_account`](Create-Account-Page-Modifications)
+    - [`create_account_success`](Create-Account-Success-Page-Modifications)
+    - [`login`](Login-Page-Modifications)
+    - [`order_status`](Order-Status-Page-Modifications)
 
-[Admin Considerations](Admin-Considerations)
+## Admin Changes
+  - [Overview](Admin-Considerations)
 
-**Developers and Troubleshooting:**
+## Developers and Troubleshooting
 
-- [HTML/jQuery Selectors](HTML-Selectors-used-by-OPC's-jQuery)
-- [Notifications Issued](Notifications-Issued)
-- [Troubleshooting](Troubleshooting)
+  - [HTML/jQuery Selectors](HTML-Selectors-used-by-OPC's-jQuery)
+  - [Notifications Issued](Notifications-Issued)
+  - [Troubleshooting](Troubleshooting)
 
 
