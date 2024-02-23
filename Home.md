@@ -22,6 +22,7 @@ Here's a bit more organized index of the various articles in this Wiki:
 ## Developers and Troubleshooting
 
   - [HTML/jQuery Selectors](HTML-Selectors-used-by-OPC's-jQuery)
+  - [Payment Module Interoperation](Payment‐Module-Interoperation)
   - [Notifications Issued](Notifications-Issued)
   - [Troubleshooting](Troubleshooting)
 
