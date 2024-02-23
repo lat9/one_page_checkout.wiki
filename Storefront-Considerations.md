@@ -15,10 +15,6 @@ Page Name | Modifications
 
 Like its predecessors, OPC-GC/RA provides an [order_status](Order-Status-Page-Modifications) page that enables a not-logged-in customer to check the status of their order.
 
-## Additional Topics ##
-
-[Customer-Address Management](Customer-Address-Management)
-
 ## Implementation Notes ##
 
 *OPC*'s storefront guest-checkout and registered-accounts handling is controlled by three class modules:
