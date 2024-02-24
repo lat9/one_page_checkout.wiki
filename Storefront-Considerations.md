@@ -2,9 +2,8 @@ When you've enabled _One-Page Checkout_, the customer will see a single-page _si
 
 **Notes:**
 
-1. Customers that access your site using a version of **Internet Explorer less than 9.0** will continue to see the "traditional" multi-page version of the checkout process.
-2. This page uses jQuery to handle the submittal of the checkout-related form.  If the customer has disabled javascript in their browser or if there's a jQuery-related error on the page, _the customer is unable to checkout via **OPC**_.  In this case, the plugin displays a message to the customer with a link to the multi-page checkout handling so that they can still checkout.
-3. This page's display **depends heavily** on the [mode](Customer-Address-Management) that a customer uses to perform their checkout.
+1. This page uses jQuery to handle the submittal of the checkout-related form.  If the customer has disabled javascript in their browser or if there's a jQuery-related error on the page, _the customer is unable to checkout via **OPC**_.  In this case, the plugin displays a message to the customer with a link to the multi-page checkout handling so that they can still checkout.
+2. This page's display **depends heavily** on the [mode](Customer-Address-Management) that a customer uses to perform their checkout.
 
 *OPC-GC/RA* ***does not*** create `customers` database records for its processing; address- and contact-information for a guest-placed order is recorded *only in that order*.  Instead, its admin-initialization script creates "dummy" records that identify a guest-customer (in the `customers` and `customers_info` tables) as well as "dummy" records that identify a temporary billing- and shipping-address (in the `address_book` table).
 
