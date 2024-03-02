@@ -4,15 +4,16 @@ These notifications are issued in `function` scope via `$this`, so watching obse
 
 | Notifier | Description |
 | ----- |  ----- |
+| [NOTIFY_OPC_SET_DISABLED](#set-disabled) | Issued during the `checkEnabled` method, allows an observer to separately disable _OPC_. Added for v2.5.0. |
 | [NOTIFY_OPC_GUEST_CHECKOUT_OVERRIDE](#guest-checkout-override) | Issued at the start of the guest-checkout processing. |
 | [NOTIFY_OPC_GUEST_CUSTOMER_INFO_INIT](#add-guest-customer-fields) | Issued at the start of the guest-checkout processing, *if* guest-checkout is enabled. |
 | [NOTIFY_OPC_INIT_ADDRESS_FROM_DB](#initialize-customer-address) | Issued prior to the formatting of an address, for account-holding customers. |
 | [NOTIFY_OPC_INIT_ADDRESS_FOR_GUEST](#initialize-guest-address) | Issued prior to the formatting of an address, for guest customers. |
 | [NOTIFY_OPC_VALIDATE_SAVE_GUEST_INFO](#validate-guest-information) | Issued upon a *change* in a guest-customer's information. |
-| [NOTIFY_OPC_ADDRESS_VALIDATION](address-validation) | Issued upon a change to one of a customer's addresses.  Added for *OPC* v2.3.0. |
-| [NOTIFY_OPC_ADDRESS_BOOK_SQL](#address-book-sql-override) | Issued while checking to see if a submitted address-change is a pre-existing address.  Added for _OPC_ v2.3.3. |
-| [NOTIFY_OPC_ADDRESS_ARRAY_TO_STRING](#address-to-string) | Issued during the processing to determine whether an in-database address-book record matches a change submitted by the customer.  Added for _OPC_ v2.3.3. |
-| [NOTIFY_OPC_EXISTING_ADDRESS_BOOK_RECORD](#existing-address-book-record) | Issued for account-holding customers, when an matching address-book record is being used. Added for _OPC_ v2.5.0 |
+| [NOTIFY_OPC_ADDRESS_VALIDATION](address-validation) | Issued upon a change to one of a customer's addresses.  Added for v2.3.0. |
+| [NOTIFY_OPC_ADDRESS_BOOK_SQL](#address-book-sql-override) | Issued while checking to see if a submitted address-change is a pre-existing address.  Added for v2.3.3. |
+| [NOTIFY_OPC_ADDRESS_ARRAY_TO_STRING](#address-to-string) | Issued during the processing to determine whether an in-database address-book record matches a change submitted by the customer.  Added for v2.3.3. |
+| [NOTIFY_OPC_EXISTING_ADDRESS_BOOK_RECORD](#existing-address-book-record) | Issued for account-holding customers, when an matching address-book record is being used. Added for v2.5.0. |
 | [NOTIFY_OPC_ADDED_ADDRESS_BOOK_RECORD](#added-address-book-record) | Issued for account-holding customers, when an address-book record has been added. |
 | [OPC_ADDED_CUSTOMER_RECORD_FOR_GUEST](#creating-customer-record-for-guest) | Issued during the `checkout_success` page's processing when a guest customer chooses to convert their account to a registered one. |
 | [NOTIFY_OPC_ADDED_CUSTOMER_RECORD_FOR_GUEST](#creating-customer-record-for-guest) | Added in *OPC v2.4.0* to provide integration with Zen Cart 1.5.8's auto-loaded observer class, provides the same interface as the notification above. |
@@ -22,6 +23,17 @@ These notifications are issued in `function` scope via `$this`, so watching obse
 The sections below document the variables supplied by each notification.
 
 -----
+
+#### Set Disabled
+
+This notifier fires during the `checkEnabled` method and allows an observer to disable _OPC_, regardless the _OPC_ configuration settings.
+
+The following variables are passed with the notification:
+
+| Variable 'name' | Description                                                  |
+| :-------------: | :----------------------------------------------------------- |
+|       $p1       | n/a.  An empty array.                                       |
+|       $p2       | (r/w) Contains a reference to the (boolean)`$set_disabled` flag, initially set to `(bool)false`.  The observer sets this value to `(bool)true` if _OPC_ operations should be disabled. |
 
 #### Guest Checkout Override
 
