@@ -35,6 +35,8 @@ The following variables are passed with the notification:
 |       $p1       | n/a.  An empty array.                                       |
 |       $p2       | (r/w) Contains a reference to the (boolean)`$set_disabled` flag, initially set to `(bool)false`.  The observer sets this value to `(bool)true` if _OPC_ operations should be disabled. |
 
+_**Note:**_ OPC's observer class (which issues the initial request to `checkEnabled`) is loaded at CP 97. An observer that wants to disable the `checkout_one` page &mdash; forcing 3-page checkout &mdash; needs to be loaded prior to that!
+
 #### Guest Checkout Override
 
 This notifier fires at the very beginning of OPC's guest-checkout processing.  A watching observer can indicate that guest-checkout is not allowed.
