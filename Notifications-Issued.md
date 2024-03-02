@@ -12,6 +12,7 @@ These notifications are issued in `function` scope via `$this`, so watching obse
 | [NOTIFY_OPC_ADDRESS_VALIDATION](address-validation) | Issued upon a change to one of a customer's addresses.  Added for *OPC* v2.3.0. |
 | [NOTIFY_OPC_ADDRESS_BOOK_SQL](#address-book-sql-override) | Issued while checking to see if a submitted address-change is a pre-existing address.  Added for _OPC_ v2.3.3. |
 | [NOTIFY_OPC_ADDRESS_ARRAY_TO_STRING](#address-to-string) | Issued during the processing to determine whether an in-database address-book record matches a change submitted by the customer.  Added for _OPC_ v2.3.3. |
+| [NOTIFY_OPC_EXISTING_ADDRESS_BOOK_RECORD](#existing-address-book-record) | Issued for account-holding customers, when an matching address-book record is being used. Added for _OPC_ v2.5.0 |
 | [NOTIFY_OPC_ADDED_ADDRESS_BOOK_RECORD](#added-address-book-record) | Issued for account-holding customers, when an address-book record has been added. |
 | [OPC_ADDED_CUSTOMER_RECORD_FOR_GUEST](#creating-customer-record-for-guest) | Issued during the `checkout_success` page's processing when a guest customer chooses to convert their account to a registered one. |
 | [NOTIFY_OPC_ADDED_CUSTOMER_RECORD_FOR_GUEST](#creating-customer-record-for-guest) | Added in *OPC v2.4.0* to provide integration with Zen Cart 1.5.8's auto-loaded observer class, provides the same interface as the notification above. |
@@ -157,6 +158,16 @@ The following variables are passed with the notification:
 | :-------------: | :----------------------------------------------------------- |
 |       $p1       | (r/o) Contains an associative array, containing the address-related elements used to form the comparison-address-string contained in `$p2`. |
 |       $p2       | (r/w) A string containing the current to-be-issued SQL query used to gather address-book records for the current customer. |
+
+#### Existing Address Book Record
+
+This notifier fires &mdash; for account-holding customers *only* &mdash; when a matching `address_book` record has been found for a customer's entered address.  The observer can use the information provided to possibly update that address-book record with additional information.
+
+The following variables are passed with the notification:
+
+| Variable 'name' | Description |
+| :-----: | :------ |
+| $p1 | (r/o) Contains an associative array, identifying the `address_book_id` created for the customer. |
 
 #### Added Address Book Record
 
