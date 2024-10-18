@@ -20,5 +20,5 @@ When a matching order-number and email-address is entered, the page displays the
 
 ----------
 
-The language-text associated with the changes is found in `includes/languages/english/order_status.php` and the page-template is found in `includes/templates/template_default/templates/tpl_order_status_default.php`.
+The language-text associated with the changes is found in `includes/languages/english/lang.order_status.php` and the page-template is found in `includes/templates/template_default/templates/tpl_order_status_default.php`.
 
