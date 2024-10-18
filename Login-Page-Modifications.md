@@ -33,4 +33,4 @@ Clicking
 - *Sign Up* causes the store's [create_account](Create-Account-Page-Modifications) page to be displayed.
 
 
-The language-text associated with the changes is found in `includes/languages/english/login_guest.php` and the page-template is found in `includes/templates/template_default/templates/tpl_login_guest.php`.
+The language-text associated with the changes is found in `includes/languages/english/lang.login_guest.php` and the page-template is found in `includes/templates/template_default/templates/tpl_login_guest.php`.
