@@ -8,4 +8,4 @@ The customer can optionally add an address to their account by navigating to the
 
 ----------
 
-The language-text associated with the changes is found in `includes/languages/english/create_account_register.php` and the page-template is found in `includes/templates/template_default/templates/tpl_create_account_register.php`.
+The language-text associated with the changes is found in `includes/languages/english/lang.create_account_register.php` and the page-template is found in `includes/templates/template_default/templates/tpl_create_account_register.php`.
