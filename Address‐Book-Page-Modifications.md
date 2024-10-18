@@ -6,4 +6,4 @@ When a store has enabled the *OPC*'s *registered-account* handling (setting ***C
 
 ----------
 
-The language-text associated with the changes is found in `includes/languages/english/address_book_register.php` and the page-template is found in `includes/templates/template_default/templates/tpl_address_book_register.php`.
+The language-text associated with the changes is found in `includes/languages/english/lang.address_book_register.php` and the page-template is found in `includes/templates/template_default/templates/tpl_address_book_register.php`.
