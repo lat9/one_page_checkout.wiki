@@ -73,7 +73,7 @@ The formatting of the Billing Address (and Shipping Address) blocks are as descr
 
 ### Upper Message
 
-The *Upper Message* section *conditionally* displays at the very top of the page.  This message, which defaults to empty text, can be customized by editing the TEXT_CHECKOUT_ONE_TOP_INSTRUCTIONS definition, present in `includes/languages/english/checkout_one.php`.  If you're going to change the text, you should copy that file to `includes/languages/YOUR_LANGUAGE/YOUR_TEMPLATE/checkout_one.php` before making your edits.
+The *Upper Message* section *conditionally* displays at the very top of the page.  This message, which defaults to empty text, can be customized by editing the TEXT_CHECKOUT_ONE_TOP_INSTRUCTIONS definition, present in `includes/languages/english/lang.checkout_one.php`.  If you're going to change the text, you should copy that file to `includes/languages/YOUR_LANGUAGE/YOUR_TEMPLATE/lang.checkout_one.php` before making your edits.
 
 This section is formatted by `includes/templates/template_default/templates/tpl_checkout_one_default.php`.
 
@@ -123,7 +123,7 @@ The plugin's default layout displays this block full-screen width, just below th
 
 This section, displayed under the conditions described below, is formatted by `includes/templates/template_default/templates/tpl_modules_opc_instructions.php`.
 
-The plugin's default layout displays this block full-screen width, just below the <b><em>Shopping Cart</em></b> section.  If you want to display a pre-confirmation message to your customers, you'll need to change a couple of language-file constants present in `includes/languages/english/checkout_one.php`.
+The plugin's default layout displays this block full-screen width, just below the <b><em>Shopping Cart</em></b> section.  If you want to display a pre-confirmation message to your customers, you'll need to change a couple of language-file constants present in `includes/languages/english/lang.checkout_one.php`.
 
 If you're going to change the text, you should copy that file to `includes/languages/YOUR_LANGUAGE/YOUR_TEMPLATE/checkout_one.php` before making your edits; two constants are &quot;involved&quot;:
 
