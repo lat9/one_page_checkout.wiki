@@ -6,4 +6,4 @@ When a store has enabled the *OPC*'s registered-account handling (setting ***Con
 
 ----------
 
-The language-text associated with the changes is found in `includes/languages/english/create_account_success_register.php` and the page-template is found in `includes/templates/template_default/templates/tpl_create_account_success_register.php`.
+The language-text associated with the changes is found in `includes/languages/english/lang.create_account_success_register.php` and the page-template is found in `includes/templates/template_default/templates/tpl_create_account_success_register.php`.
