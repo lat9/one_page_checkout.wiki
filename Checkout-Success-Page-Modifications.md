@@ -13,4 +13,4 @@ This page's layout differs slightly from the standard `checkout_success` page:
 
 ----------
 
-The language-text associated with the changes is found in `includes/languages/english/checkout_success_login.php` and `includes/languages/english/html_includes/define_checkout_success_guest.php`; the page-template is found in `includes/templates/template_default/templates/tpl_checkout_success_guest.php`.
+The language-text associated with the changes is found in `includes/languages/english/lang.checkout_success_login.php` and `includes/languages/english/html_includes/define_checkout_success_guest.php`; the page-template is found in `includes/templates/template_default/templates/tpl_checkout_success_guest.php`.
