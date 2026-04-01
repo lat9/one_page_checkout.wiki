@@ -125,7 +125,7 @@ This section, displayed under the conditions described below, is formatted by `i
 
 The plugin's default layout displays this block full-screen width, just below the <b><em>Shopping Cart</em></b> section.  If you want to display a pre-confirmation message to your customers, you'll need to change a couple of language-file constants present in `includes/languages/english/lang.checkout_one.php`.
 
-If you're going to change the text, you should copy that file to `includes/languages/YOUR_LANGUAGE/YOUR_TEMPLATE/checkout_one.php` before making your edits; two constants are &quot;involved&quot;:
+If you're going to change the text, you should copy that file to `includes/languages/YOUR_LANGUAGE/YOUR_TEMPLATE/lang.checkout_one.php` before making your edits; two constants are &quot;involved&quot;:
 
 1. <em>TEXT_CHECKOUT_ONE_INSTRUCTIONS</em>.  This constant, if not empty, results in the `fieldset` being displayed, with the text you've entered surrounded by a `p` tag
 1. <em>TEXT_CHECKOUT_ONE_INSTRUCTION_LABEL</em>.  This constant, if not empty, is displayed as the fieldset's `label`.
